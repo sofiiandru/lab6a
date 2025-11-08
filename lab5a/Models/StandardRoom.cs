@@ -4,11 +4,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace lab5a
+namespace lab5a.Models
 {
     internal class StandardRoom : Room
     {
-        public StandardRoom(int id, int capacity, double pricePerNight) : base(id, capacity, pricePerNight)
+        public StandardRoom(int id, int capacity, double pricePerNight) : base(id, "StandardRoom", capacity, pricePerNight)
         {
         }
     }

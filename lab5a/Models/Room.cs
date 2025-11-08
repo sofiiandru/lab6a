@@ -1,19 +1,19 @@
-﻿using System;
+﻿using lab5a.Interfaces;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace lab5a
+namespace lab5a.Models
 {
-    internal abstract class Room
+    internal abstract class Room: HotelAsset, IResidential
     {
-        public int Id {  get; private set; }
         public int Capacity { get; private set; }
         public double PricePerNight { get; private set; }
-        public Room(int id, int capacity, double pricePerNight)
+        protected Room(int id, string name, int capacity, double pricePerNight)
+            : base(id, name, pricePerNight)
         {
-            Id = id;
             Capacity = capacity;
             PricePerNight = pricePerNight;
         }
